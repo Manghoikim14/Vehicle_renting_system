@@ -1,5 +1,13 @@
+
+
+import DashboardLayout from "../layouts/DashboardLayout";
+
 function ReturnVehicle() {
-  return <h1>ReturnVehicle</h1>;
+  return (
+    <DashboardLayout>
+      <h2>ReturnVechile</h2>
+    </DashboardLayout>
+  );
 }
 
 export default ReturnVehicle;

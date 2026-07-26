@@ -1,5 +1,11 @@
+import DashboardLayout from "../layouts/DashboardLayout";
+
 function RentVehicle() {
-  return <h1>RentVehicle</h1>;
+  return (
+    <DashboardLayout>
+      <h2>RentVehicle</h2>
+    </DashboardLayout>
+  );
 }
 
 export default RentVehicle;
