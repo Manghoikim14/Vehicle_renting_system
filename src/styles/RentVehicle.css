@@ -1,0 +1,52 @@
+.rent-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.rent-container h1 {
+    margin-bottom: 25px;
+}
+
+.rent-form {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.rent-btn {
+    grid-column: span 2;
+
+    background: #2563eb;
+    color: white;
+
+    border: none;
+    padding: 12px;
+
+    border-radius: 6px;
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+.rent-btn:hover {
+    background: #1d4ed8;
+}
