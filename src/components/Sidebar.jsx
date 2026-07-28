@@ -1,19 +1,68 @@
 import { Link } from "react-router-dom";
+import {
+  FaTachometerAlt,
+  FaCar,
+  FaList,
+  FaKey,
+  FaUndo,
+  FaChartBar,
+} from "react-icons/fa";
+
+import "../styles/Sidebar.css";
 
 function Sidebar() {
   return (
-    <div className="sidebar">
-      <h2>Vehicle Rental</h2>
+    <aside className="sidebar">
+      <h2 className="logo">🚗 Vehicle Rental</h2>
 
-      <ul>
-        <li><Link to="/dashboard">Dashboard</Link></li>
-        <li><Link to="/add-vehicle">Add Vehicle</Link></li>
-        <li><Link to="/view-vehicles">View Vehicles</Link></li>
-        <li><Link to="/rent-vehicle">Rent Vehicle</Link></li>
-        <li><Link to="/return-vehicle">Return Vehicle</Link></li>
-        <li><Link to="/reports">Reports</Link></li>
-      </ul>
-    </div>
+      <nav>
+        <ul>
+
+          <li>
+            <Link to="/dashboard">
+              <FaTachometerAlt className="icon" />
+              Dashboard
+            </Link>
+          </li>
+
+          <li>
+            <Link to="/add-vehicle">
+              <FaCar className="icon" />
+              Add Vehicle
+            </Link>
+          </li>
+
+          <li>
+            <Link to="/view-vehicles">
+              <FaList className="icon" />
+              View Vehicles
+            </Link>
+          </li>
+
+          <li>
+            <Link to="/rent-vehicle">
+              <FaKey className="icon" />
+              Rent Vehicle
+            </Link>
+          </li>
+
+          <li>
+            <Link to="/return-vehicle">
+              <FaUndo className="icon" />
+              Return Vehicle
+            </Link>
+          </li>
+
+          <li>
+            <Link to="/reports">
+              <FaChartBar className="icon" />
+              Reports
+            </Link>
+          </li>
+
+        </ul>
+      </nav>
+    </aside>
   );
 }
 

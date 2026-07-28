@@ -13,7 +13,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         
-
+        <Route path="/" element={<Dashboard />} />
         {/* Dashboard */}
         <Route path="/dashboard" element={<Dashboard />} />
 
